@@ -29,4 +29,5 @@ IP地址： `192.168.7.1` 用户`root` 密码 `admin`
 <br>15.集成bind-client，bash，autossh网络工具
 <br>16.集成tftp的ipxe启动以及ipxe所需要的网启配置文件
 
-
+![](https://github.com/teasiu/hg255d/raw/main/diy/123.png)
+![](https://github.com/teasiu/hg255d/raw/main/diy/124.png)
