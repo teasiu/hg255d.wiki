@@ -29,5 +29,4 @@ IP地址： `192.168.7.1` 用户`root` 密码 `admin`
 <br>15.集成bind-client，bash，autossh网络工具
 <br>16.集成tftp的ipxe启动以及ipxe所需要的网启配置文件
 
-![](/diy/123.png)
-![](/diy/124.png)
+
